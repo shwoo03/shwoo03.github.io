@@ -6,10 +6,12 @@ tags: []
 render_with_liquid: false
 notion_id: "367eaafe-e12e-80fd-ac5b-deda59e3ab12"
 notion_url: "https://app.notion.com/p/File-path-traversal-simple-case-367eaafee12e80fdac5bdeda59e3ab12"
-notion_last_edited: "2026-12-16T18:50:00.000Z"
+notion_last_edited: "2026-12-16T18:58:00.000Z"
 ---
 
 <div class="notion-page" markdown="1">
+
+<strong>출처:</strong> <a href="https://portswigger.net/web-security/file-path-traversal/lab-simple">PortSwigger — File path traversal, simple case</a>
 
 ### 설명
 {: id="설명"}
