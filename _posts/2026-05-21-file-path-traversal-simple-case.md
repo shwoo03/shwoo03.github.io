@@ -6,15 +6,15 @@ tags: []
 render_with_liquid: false
 notion_id: "367eaafe-e12e-80fd-ac5b-deda59e3ab12"
 notion_url: "https://app.notion.com/p/File-path-traversal-simple-case-367eaafee12e80fdac5bdeda59e3ab12"
-notion_last_edited: "2026-12-16T18:58:00.000Z"
+notion_last_edited: "2026-12-16T19:14:00.000Z"
 ---
 
 <div class="notion-page" markdown="1">
 
 <strong>출처:</strong> <a href="https://portswigger.net/web-security/file-path-traversal/lab-simple">PortSwigger — File path traversal, simple case</a>
 
-### 설명
-{: id="설명"}
+### 문제 설명
+{: id="문제-설명"}
 
 - 이 실습에는 상품 이미지 표시 기능에 경로 탐색 취약점이 포함되어 있다.
 - 실습을 해결하려면 <code>/etc/passwd</code> 파일의 내용을 가져온다.

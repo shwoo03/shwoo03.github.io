@@ -6,15 +6,15 @@ tags: []
 render_with_liquid: false
 notion_id: "367eaafe-e12e-803f-b7fe-ced823b44102"
 notion_url: "https://app.notion.com/p/Unprotected-admin-functionality-367eaafee12e803fb7feced823b44102"
-notion_last_edited: "2026-12-16T19:05:00.000Z"
+notion_last_edited: "2026-12-16T19:14:00.000Z"
 ---
 
 <div class="notion-page" markdown="1">
 
 출처: <a href="https://portswigger.net/web-security/access-control/lab-unprotected-admin-functionality">https://portswigger.net/web-security/access-control/lab-unprotected-admin-functionality</a>
 
-### 내용
-{: id="내용"}
+### 문제 설명
+{: id="문제-설명"}
 
 - 이 실습에는 보호되지 않은 관리자 패널이 있다.
 - 사용자 <code>carlos</code>를 삭제하여 실습을 해결한다.

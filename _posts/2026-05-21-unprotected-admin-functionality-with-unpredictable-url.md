@@ -6,15 +6,15 @@ tags: []
 render_with_liquid: false
 notion_id: "367eaafe-e12e-80d2-9a32-d2366d56d3d5"
 notion_url: "https://app.notion.com/p/Unprotected-admin-functionality-with-unpredictable-URL-367eaafee12e80d29a32d2366d56d3d5"
-notion_last_edited: "2026-12-16T19:13:00.000Z"
+notion_last_edited: "2026-12-16T19:14:00.000Z"
 ---
 
 <div class="notion-page" markdown="1">
 
 출처: <a href="https://portswigger.net/web-security/access-control/lab-unprotected-admin-functionality-with-unpredictable-url">https://portswigger.net/web-security/access-control/lab-unprotected-admin-functionality-with-unpredictable-url</a>
 
-### 내용
-{: id="내용"}
+### 문제 설명
+{: id="문제-설명"}
 
 - 이 실습에는 보호되지 않은 관리자 패널이 있다. 이 패널은 예측할 수 없는 위치에 있지만, 그 위치는 애플리케이션 어딘가에 공개되어 있다.
 - 관리자 패널에 접근하고 이를 사용하여 사용자 <code>carlos</code>를 삭제함으로써 실습을 해결한다.
