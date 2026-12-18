@@ -6,7 +6,7 @@ tags: []
 render_with_liquid: false
 notion_id: "420eaafe-e12e-8093-bb40-f425f7e92517"
 notion_url: "https://app.notion.com/p/Pennyworth-420eaafee12e8093bb40f425f7e92517"
-notion_last_edited: "2026-11-24T16:58:00.000Z"
+notion_last_edited: "2026-12-18T18:18:00.000Z"
 ---
 
 <div class="notion-page" markdown="1">
@@ -196,7 +196,7 @@ qwer1234
 
 ![Snapzy\_2026-11-25\_01-53-22\_899](/assets/img/notion/420eaafee12e8093bb40f425f7e92517/Snapzy_2026-11-25_01-53-22_899.png){: w="1601" h="262" }
 
-현재 우리 공인 IP는 10.10.15.216이다. 
+현재 우리 IP는 10.10.15.216이다. 
 
 ```plaintext
 nc -lvnp 10000
