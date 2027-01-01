@@ -158,7 +158,7 @@ allowed.userlist.passwd 파일에서 비밀번호를 확인해보면 다음과 �
 
 ![image-6](/assets/img/notion/40beaafee12e80028157f16ae0b2f40b/image-6.png){: w="1409" h="1049" }
 
-<code>c7110277ac44d78b6a9fff2232434d16</code>
+<code>[FLAG REDACTED]</code>
 
 <div class="notion-blank"></div>
 

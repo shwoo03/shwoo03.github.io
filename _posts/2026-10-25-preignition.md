@@ -159,7 +159,7 @@ http://10.129.58.186/admin.php
 
 로그인은 대충 admin/admin 하니까 나옴
 
-<code>6483bee07c1c1d57f14e5b0717503c73</code>
+<code>[FLAG REDACTED]</code>
 
 <div class="notion-blank"></div>
 

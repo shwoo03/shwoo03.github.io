@@ -30,3 +30,10 @@ assets/js/dist
 *~
 .DS_Store
 Thumbs.db
+
+# Notion import staging
+assets/img/notion/.*.tmp
+
+# Project-local publishing tools, OCR models and temporary evidence
+.cache/
+__pycache__/

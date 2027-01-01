@@ -127,7 +127,7 @@ xfreerdp /v:10.129.1.13 /u:Administrator /p:""
 
 ![image-3](/assets/img/notion/403eaafee12e80c9879dfd13f8f0c1f9/image-3.png){: w="434" h="161" }
 
-<code>951fa96d7830c451b536be5a6be008a0</code>
+<code>[FLAG REDACTED]</code>
 
 <div class="notion-blank"></div>
 

@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+# Keep the publishing Python, OCR wheels, models and temporary files in this repo.
+set -euo pipefail
+project_root="$(cd -P "$(dirname "$0")/.." && pwd)"
+python3 - "$project_root" <<'PY'
+import sys
+from pathlib import Path
+root = Path(sys.argv[1]).resolve()
+cache = (root / '.cache').resolve()
+if not cache.is_relative_to(root):
+    raise SystemExit('Refusing a cache directory outside the project')
+for name in ('', 'tmp', 'uv', 'python', 'bin'):
+    destination = (cache / name).resolve()
+    if not destination.is_relative_to(root):
+        raise SystemExit('Refusing a publishing directory outside the project')
+    destination.mkdir(parents=True, exist_ok=True)
+PY
+export UV_CACHE_DIR="$project_root/.cache/uv"
+export UV_PYTHON_INSTALL_DIR="$project_root/.cache/python"
+export UV_PYTHON_BIN_DIR="$project_root/.cache/bin"
+export TMPDIR="$project_root/.cache/tmp"
+exec uv run --no-project --python 3.12 \
+  --with-requirements "$project_root/tools/flag-redaction-requirements.txt" python "$@"

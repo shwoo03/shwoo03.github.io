@@ -1,0 +1,2282 @@
+{
+  "version": "3:rapidocr-3.10.1",
+  "images": {
+    "assets/img/favicons/apple-touch-icon.png": {
+      "sha256": "06fafa424604af22404f8817cb462b827bc4b16d5dd5bd6aafa48b776ef38cc5",
+      "size": [
+        180,
+        180
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false,
+      "origin": "jekyll-theme-chirpy"
+    },
+    "assets/img/favicons/favicon-96x96.png": {
+      "sha256": "2a9bc23af6d4cd1f7cb4b7119a8fcb1e749f97988eaa10c7b788150c211998a2",
+      "size": [
+        96,
+        96
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false,
+      "origin": "jekyll-theme-chirpy"
+    },
+    "assets/img/favicons/web-app-manifest-192x192.png": {
+      "sha256": "f6a5b94e40b29ba88fe04028cca004acebb7e12763dac0456e4c6985bb7f8f8a",
+      "size": [
+        192,
+        192
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false,
+      "origin": "jekyll-theme-chirpy"
+    },
+    "assets/img/favicons/web-app-manifest-512x512.png": {
+      "sha256": "14c90748504397c3ca44f0cabc0f32e94588fad3ccb6789355350f28568e6a85",
+      "size": [
+        512,
+        512
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false,
+      "origin": "jekyll-theme-chirpy"
+    },
+    "assets/img/notion/367eaafee12e803fb7feced823b44102/Snapzy_2026-12-17_04-02-53_251.png": {
+      "sha256": "b0220412d6f2b682c316a7e267df4dbf240e13baf698677fc16f4bc0b0f814cb",
+      "size": [
+        728,
+        101
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/367eaafee12e803fb7feced823b44102/image.png": {
+      "sha256": "3219fd534f1a7e418d75bcf16e06c5d710dcc2bb2f033f40c5470ab160f7731f",
+      "size": [
+        1582,
+        678
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/367eaafee12e805b9e5ef1b161399bb3/Snapzy_2026-12-17_04-39-37_525.png": {
+      "sha256": "78c00b082cad3a4426eb5e2466c5677229b151d18ce2205480f6bd66ad50772d",
+      "size": [
+        772,
+        442
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/367eaafee12e805b9e5ef1b161399bb3/Snapzy_2026-12-17_04-40-38_581.png": {
+      "sha256": "2f51877300b7bd2001817546bc3326ee240bca9dd653fb7fa211249e3d2df349",
+      "size": [
+        743,
+        1025
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/367eaafee12e805b9e5ef1b161399bb3/image.png": {
+      "sha256": "affe55e2f800de0f23f596679947450c25c1e456afa2ef31983b2f914d99dd68",
+      "size": [
+        1210,
+        702
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/367eaafee12e8093a25edd7921805475/Snapzy_2026-12-17_04-17-24_659.png": {
+      "sha256": "9910bd8ab5fcab6e30852cd7cd128a77019f6dc543741151e7a9ad7a6240c5a5",
+      "size": [
+        764,
+        467
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/367eaafee12e8093a25edd7921805475/Snapzy_2026-12-17_04-19-24_169.png": {
+      "sha256": "3c8bc7c826826dd84849bb93e87a4a00e397d61768b98f15749841cf7e8b8a26",
+      "size": [
+        1218,
+        442
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/367eaafee12e809595a3d1a70cec1f35/Snapzy_2026-12-18_00-08-04_277.png": {
+      "sha256": "2d2c6aad8760663936fdf49b2dcdcf4a98f5147d7bfe1f7f807b976c8b8aaa9f",
+      "size": [
+        710,
+        157
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/367eaafee12e80d29a32d2366d56d3d5/Snapzy_2026-12-17_04-09-14_900.png": {
+      "sha256": "c6224de6016edfeb7ae8ee6388ae045416c1c175d460a56ccabd21b5683390fb",
+      "size": [
+        549,
+        175
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/367eaafee12e80d29a32d2366d56d3d5/Snapzy_2026-12-17_04-11-46_554.png": {
+      "sha256": "a5be8b26126472e7a6867ba347eedf106aefbb58b3272e09120feb0212898b6a",
+      "size": [
+        1835,
+        524
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/367eaafee12e80e9a7b1e6e4c488b2f2/Snapzy_2026-12-17_04-31-51_076.png": {
+      "sha256": "2a0cff2e77182c53819975d7145e6f1ced7b60fb0a7f4c94b2942e1c1edaa1f9",
+      "size": [
+        599,
+        130
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/367eaafee12e80e9a7b1e6e4c488b2f2/Snapzy_2026-12-17_04-32-44_169.png": {
+      "sha256": "81f7227f1281614ae66bb4951bfabcbf78ee921bead71f0999182adf6062db16",
+      "size": [
+        1463,
+        671
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/367eaafee12e80fdac5bdeda59e3ab12/Snapzy_2026-12-17_03-44-40_217.png": {
+      "sha256": "efa6c61a548f5a6366869e8cc2a132d77119251fef9cee9235a15ac1ea3662d2",
+      "size": [
+        1112,
+        806
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/367eaafee12e80fdac5bdeda59e3ab12/Snapzy_2026-12-17_03-49-52_152.png": {
+      "sha256": "0992c4299e5023e0aa1f1022524f070d29e70a3550d3761fd54075fa67bbf3f1",
+      "size": [
+        1112,
+        1066
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/367eaafee12e80fdac5bdeda59e3ab12/image.png": {
+      "sha256": "1f17a0c164912301b2de39a2a0fa619108eaec59a6e3ebd5d554cfd8c4a4d66e",
+      "size": [
+        698,
+        210
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3a0eaafee12e8046a2e8e25eecee366d/Snapzy_2026-12-18_02-46-28_661.png": {
+      "sha256": "c21f245da59dedc5d207d811fd6c4cca41fd2c91268a3d362df5c2bcd29a8693",
+      "size": [
+        898,
+        441
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3a0eaafee12e8046a2e8e25eecee366d/Snapzy_2026-12-18_02-46-39_237.png": {
+      "sha256": "be2e43ca5203d1465db60b0aed87af259a72cf7bcd7ae59358f1fff5b06acb70",
+      "size": [
+        1231,
+        639
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3a0eaafee12e8046a2e8e25eecee366d/Snapzy_2026-12-18_02-47-40_234.png": {
+      "sha256": "faad767572b88b1eb98e5ae1199f9bffadabdca2010fd4d291d94ad2c1c34757",
+      "size": [
+        1226,
+        495
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3a0eaafee12e8070b46fca004e7ada98/image-2.png": {
+      "sha256": "4587c3b6f89a8b58835cdf55d422c51a992dac25db4c0e29922912f9b3c1ba7a",
+      "size": [
+        956,
+        1206
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3a0eaafee12e8070b46fca004e7ada98/image.png": {
+      "sha256": "b4731c5f6c6c35025a05e4a7a830b49d064be5c41d3e0f4193a6a2dfcfc97358",
+      "size": [
+        980,
+        72
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3a0eaafee12e80c79439d208770d51c2/Snapzy_2026-12-30_21-58-47_752.png": {
+      "sha256": "84c149c0dd3f55880f6e2be7f6dd0ab490d8058dd2bf700bcc47a91cf76e5f90",
+      "size": [
+        1115,
+        553
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3a0eaafee12e80c79439d208770d51c2/Snapzy_2026-12-30_21-59-38_953.png": {
+      "sha256": "a1c99ba7349ee73896899db6dd3599e4a338253e822155c54c8aab4aee4c4c9b",
+      "size": [
+        364,
+        256
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3a0eaafee12e80c79439d208770d51c2/Snapzy_2026-12-30_22-03-35_794.png": {
+      "sha256": "cd83203b599b4dc2752d448754dae16e180e4d07ee3b0a34be3c3f9e213a7561",
+      "size": [
+        2924,
+        615
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3a1eaafee12e80a8abc8c5e04e719a7a/Snapzy_2026-12-30_22-47-31_401.png": {
+      "sha256": "9d0204c724ca8d5c1039347bd5987608c9c90c2e6cf6266b9d3dd3b4e2e517df",
+      "size": [
+        378,
+        143
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3a1eaafee12e80a8abc8c5e04e719a7a/Snapzy_2026-12-30_22-47-41_545.png": {
+      "sha256": "cf3ffb05f8cad7215bec3ebb45a0429307c1134a0b3e7220b13b6286a8a58073",
+      "size": [
+        2465,
+        492
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3a1eaafee12e80b591e5ef2dbbeb5689/Snapzy_2026-12-30_22-29-28_153.png": {
+      "sha256": "b5d5087ccd5df052f22d26f84ad34e36d1e427d5330a69c1c39af6f65afd128d",
+      "size": [
+        369,
+        164
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3a1eaafee12e80b591e5ef2dbbeb5689/Snapzy_2026-12-30_22-31-44_120.png": {
+      "sha256": "e6652114b3a64b2df075792b09397457cd12cdaa72383eb0f77247c13dbe48ed",
+      "size": [
+        972,
+        196
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3a1eaafee12e80b591e5ef2dbbeb5689/Snapzy_2026-12-30_22-36-55_942.png": {
+      "sha256": "7490448aaae3650711c1f7beed660ab417fbaec6afba1b2956c0f7dba72b9bec",
+      "size": [
+        376,
+        345
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3a1eaafee12e80b591e5ef2dbbeb5689/Snapzy_2026-12-30_22-37-13_764.png": {
+      "sha256": "5de13e0bfaa7e88e5bfefcbc179153b304367f8fb74b4e382966ec857e17fcce",
+      "size": [
+        2120,
+        167
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3a1eaafee12e80b591e5ef2dbbeb5689/Snapzy_2026-12-30_22-37-31_338.png": {
+      "sha256": "a5489c458c3e9dc920ddfed670b69874821639ae193649471b31f24619f2e399",
+      "size": [
+        3091,
+        519
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3a4eaafee12e8075b8a3cb6708e05a93/Snapzy_2026-12-30_23-13-50_228.png": {
+      "sha256": "3784854ce68ceaf1a040132f3d840e92537b652e941dfc47e7b4d1b4275c9278",
+      "size": [
+        2645,
+        878
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3a4eaafee12e80cc82fde5e3631fae57/Snapzy_2026-12-30_22-58-14_832.png": {
+      "sha256": "4342c61caa55ae50fbfc34b0ed1f8688c5cc8ca762e76fef9204b6c35288a3d4",
+      "size": [
+        1102,
+        588
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3a4eaafee12e80cc82fde5e3631fae57/Snapzy_2026-12-30_22-58-20_312.png": {
+      "sha256": "60b65976c6ed33f5864f6f6397f3635b438abaf18989cac4b2391901a6915554",
+      "size": [
+        2531,
+        509
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3c0eaafee12e80cfaddcd6cb873a0f50/image-2.png": {
+      "sha256": "d47d8e3979a23fabe012c3e15f43676808d28429f315a0f2eeb1459c180f1dec",
+      "size": [
+        2278,
+        768
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3c0eaafee12e80cfaddcd6cb873a0f50/image.png": {
+      "sha256": "113dd2aafd747f05f2c4f7df2f0fb1010ed0459ab96f8ecc23987b29c01ef65c",
+      "size": [
+        1504,
+        120
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3f6eaafee12e805fa519f65bd4a7d59e/CVE-2026-20841.png": {
+      "sha256": "974bbea97028b6adf2a0bf402da67bbca624e7158c21f9ac1d58285f389f187b",
+      "size": [
+        1200,
+        600
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3f6eaafee12e805fa519f65bd4a7d59e/fluidicon.png": {
+      "sha256": "2a899a9f5165ea57059efa5f45110110b6a0729b19ced2964adcd50cfe73a671",
+      "size": [
+        512,
+        512
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3f6eaafee12e805fa519f65bd4a7d59e/image-2.png": {
+      "sha256": "06b052c917e22ad6556655112c6c2dcff218c590efde34b306bec1407fb93b00",
+      "size": [
+        1434,
+        637
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3f6eaafee12e805fa519f65bd4a7d59e/image-3.png": {
+      "sha256": "449a3064549a31ef265123694aecc40888dc72a98dfaacdfe40e6b72f4f09afe",
+      "size": [
+        798,
+        86
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3f6eaafee12e805fa519f65bd4a7d59e/image-4.png": {
+      "sha256": "a992ff1508a476981e99e93a9a4d97f59ff38cee07d3c0a55824a9eea91bf37a",
+      "size": [
+        1713,
+        921
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3f6eaafee12e805fa519f65bd4a7d59e/image.png": {
+      "sha256": "f72cb1b40f62a958aacb313eeab2a136608682d8554e2fb105cb65494355a378",
+      "size": [
+        976,
+        178
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3f6eaafee12e80e1a80efe119b5a3a49/image-2.png": {
+      "sha256": "8701f5311e05657e4efc388f6a4feb92823264a548347c29638271b64071ecd9",
+      "size": [
+        2346,
+        1156
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/3f6eaafee12e80e1a80efe119b5a3a49/image-3.png": {
+      "sha256": "7c6d1cc49fd36cf634f138d51a16eae933403f4399b26f273d085d26e5768c44",
+      "size": [
+        2156,
+        424
+      ],
+      "rectangles": [
+        [
+          0,
+          231,
+          2134,
+          301
+        ]
+      ],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/3f6eaafee12e80e1a80efe119b5a3a49/image.png": {
+      "sha256": "120af4088c27b2b4d364e247451175242d1eb892338049a110716636ac235c6e",
+      "size": [
+        930,
+        192
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/3f6eaafee12e80f08f4bfbeeea42ef5a/image-2.png": {
+      "sha256": "e89cccd94fa583c11d854786a0ab64481c23aa287419bcef618c8512263b2114",
+      "size": [
+        608,
+        162
+      ],
+      "rectangles": [
+        [
+          15,
+          95,
+          348,
+          124
+        ]
+      ],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/3f6eaafee12e80f08f4bfbeeea42ef5a/image.png": {
+      "sha256": "ef2701f69c76bb314c952feaae97a171f332d726fb66f384b676c3a7004f60a2",
+      "size": [
+        641,
+        142
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/3feeaafee12e80508923d36d526170cc/ai-memory.png": {
+      "sha256": "25bb46cfbaf502d6cb34f2aee0a171a1b47deaede7e73080472293b48ddfa03b",
+      "size": [
+        1200,
+        600
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3feeaafee12e80508923d36d526170cc/apple-touch-icon.png": {
+      "sha256": "e791f027cc063a47c18fd0382231d8fe3615a9e023b1edbacb022d5283967673",
+      "size": [
+        180,
+        180
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3feeaafee12e80508923d36d526170cc/arxiv-logo-fb.png": {
+      "sha256": "ab77af3fa25e0e9002d8c752407598c670984ea6c990494842c2c5a9549d92cb",
+      "size": [
+        1200,
+        700
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3feeaafee12e80508923d36d526170cc/fluidicon.png": {
+      "sha256": "2a899a9f5165ea57059efa5f45110110b6a0729b19ced2964adcd50cfe73a671",
+      "size": [
+        512,
+        512
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3feeaafee12e80508923d36d526170cc/image-2.png": {
+      "sha256": "818acf796b7fda485c0f9e714c09ae0e44edb7e01a9fb7980bd5be5e8db11859",
+      "size": [
+        2104,
+        802
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3feeaafee12e80508923d36d526170cc/image-3.png": {
+      "sha256": "0e9ed5fd0e6d0371ca20acfa510e435c5992f0e45d8e668bfd4cc10df1ff53a9",
+      "size": [
+        2918,
+        1584
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3feeaafee12e80508923d36d526170cc/image.png": {
+      "sha256": "fbf30a16636d4771678e22accfc5eecc9978fb07daf70e1125ab020720042288",
+      "size": [
+        2434,
+        1536
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3feeaafee12e80508923d36d526170cc/mermaid-diagram-2.png": {
+      "sha256": "eedab47c799161432d42361ac08cdf83c93da67732ebb6957afcbcffbd4fc05c",
+      "size": [
+        570,
+        1886
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3feeaafee12e80508923d36d526170cc/mermaid-diagram.png": {
+      "sha256": "22fb3de18fc96effa28dfbecf5337cbb93a549d203de64c3427fc34c62a65e5c",
+      "size": [
+        1010,
+        1570
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3feeaafee12e8050bc2ad3f0e8550741/image-2.png": {
+      "sha256": "dd117f7b86244d196354d8cbd3fe54be5671cad708ad55510b06ed700f3cee84",
+      "size": [
+        572,
+        350
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3feeaafee12e8050bc2ad3f0e8550741/image-3.png": {
+      "sha256": "e0ac48dbe4372f4dd0dd9b165038cee8453c3034ec644743210fc576c00865d0",
+      "size": [
+        602,
+        420
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3feeaafee12e8050bc2ad3f0e8550741/image-4.png": {
+      "sha256": "f2aaa1d5d0cca9eb7401106c8a073fb09cad80b164559d0b91e8da9530da8cf8",
+      "size": [
+        352,
+        201
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3feeaafee12e8050bc2ad3f0e8550741/image-5.png": {
+      "sha256": "42fc767342d6fb437f58c0ee3f631296708794f0995988c35e3366b24e841d5e",
+      "size": [
+        559,
+        558
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3feeaafee12e8050bc2ad3f0e8550741/image.png": {
+      "sha256": "73a5cad43278cdea3ccc56cd8852f6c9324fca21a6c7c9dddda65c775c99a1e6",
+      "size": [
+        1090,
+        314
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3feeaafee12e80cba09df196c05df3ab/image-2.png": {
+      "sha256": "ba1df53c771913832e52fad73b94b46613e500508be74976df9d3c11e00f0e4f",
+      "size": [
+        556,
+        445
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3feeaafee12e80cba09df196c05df3ab/image.png": {
+      "sha256": "c567a3462087f4fd4e02881b6e9ed40ed3a2fbba70c0ebbad3466b297db17f1d",
+      "size": [
+        709,
+        676
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3feeaafee12e80ebab52d09d158c7e7e/be738d5c-fb7c-4d9f-b7a3-8bd0a19c1665.png": {
+      "sha256": "3c0bc88b686e34ca86a6ce56a76b10c6a2975d9851d0ce231df85e2293aef806",
+      "size": [
+        481,
+        533
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3feeaafee12e80ebab52d09d158c7e7e/image-10.png": {
+      "sha256": "ffef7a8704b0bc5ffa3057cf6818a9857a8990dc8d10c3e2e7564e058398dd8e",
+      "size": [
+        1634,
+        774
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3feeaafee12e80ebab52d09d158c7e7e/image-2.png": {
+      "sha256": "e32aaf6e1fc5c26a47ea51fd97e083eacd2865ce528ff1ca28663e288bc1a8c1",
+      "size": [
+        1948,
+        402
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3feeaafee12e80ebab52d09d158c7e7e/image-3.png": {
+      "sha256": "640c4353cb170db71798e4974eac70bd854abb86b87f979efc6cbe587909e558",
+      "size": [
+        722,
+        1674
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3feeaafee12e80ebab52d09d158c7e7e/image-4.png": {
+      "sha256": "516d11a5c96cef835f81a513f30f89d84fac0b04e566e09bef45bf7c7e55a7b3",
+      "size": [
+        854,
+        613
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3feeaafee12e80ebab52d09d158c7e7e/image-5.png": {
+      "sha256": "c28453aad028b7245a7b203b86379917a5116c47ab1ce1faad05d4bd6e897abd",
+      "size": [
+        1764,
+        1140
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3feeaafee12e80ebab52d09d158c7e7e/image-6.png": {
+      "sha256": "6d02e53c8ba1cd99c95fb39c500da5d2ce3f70b13523cc88616bc605f6af98ff",
+      "size": [
+        1778,
+        1392
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3feeaafee12e80ebab52d09d158c7e7e/image-7.png": {
+      "sha256": "c307e2a198d35ca491410daf47e24722729d92357f04e3f68ff6a71a42d650de",
+      "size": [
+        1730,
+        518
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3feeaafee12e80ebab52d09d158c7e7e/image-8.png": {
+      "sha256": "e8b3043887c0249c7c8d9b2c371f89ce110876fcd9139e9382032edbe67968af",
+      "size": [
+        1708,
+        578
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3feeaafee12e80ebab52d09d158c7e7e/image-9.png": {
+      "sha256": "17db351c647af2b6de3ad9b6c2a31258c5eb222cc5bea22f8363dce57341f82e",
+      "size": [
+        1684,
+        1092
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3feeaafee12e80ebab52d09d158c7e7e/image.png": {
+      "sha256": "786f5f83c169692685c12d9ba3ad6223f0def988d0526b128a7a5b74ec5677cf",
+      "size": [
+        318,
+        541
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3feeaafee12e80efa442f2895ee833d3/image-2.png": {
+      "sha256": "5d6fb0374090257d6df16ffa10a0f13b7a641e62f22ef1ed113e5ae4d9e74bc9",
+      "size": [
+        512,
+        649
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/3feeaafee12e80efa442f2895ee833d3/image.png": {
+      "sha256": "0703943ea88d8a92cff2f4aa9a39f120df4c8c9d5ee304c3559f689b075c70a7",
+      "size": [
+        584,
+        488
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/402eaafee12e8032949ec210ef473c2e/image-2.png": {
+      "sha256": "ae3c4f62d74507f3b56c80027c611666b30cc421c060ac936e7ae0a6376f404e",
+      "size": [
+        1634,
+        512
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/402eaafee12e8032949ec210ef473c2e/image-3.png": {
+      "sha256": "c1fbc449fd881a3172943f4344c658f34514b69e9fb6333f5cd01aafe4a34a30",
+      "size": [
+        1544,
+        332
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/402eaafee12e8032949ec210ef473c2e/image-4.png": {
+      "sha256": "fe6bb8e3f5f03fa31a546a525366a03ffe8218b644038c0ee57d9f55355032dd",
+      "size": [
+        2288,
+        1028
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/402eaafee12e8032949ec210ef473c2e/image.png": {
+      "sha256": "83878e4f2657db12acb2deaa3830b5f8cf8635f21649342d85a7a919ae48c74a",
+      "size": [
+        1442,
+        394
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/402eaafee12e8089b35fdd29fe8b45dd/image-2.png": {
+      "sha256": "c0ee46b1b37ecec4f9bb7eb8f47939982b2c321199d5c107f6cc9a4312b247ed",
+      "size": [
+        830,
+        175
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/402eaafee12e8089b35fdd29fe8b45dd/image-3.png": {
+      "sha256": "e3f4b5785c744a0b2e602235577e30ec460afec4f5218391f345dac5ef81275f",
+      "size": [
+        882,
+        105
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/402eaafee12e8089b35fdd29fe8b45dd/image-4.png": {
+      "sha256": "3ec715fa301aa135d2b10a52ca22f001619ebcef17816d70e560bcd2c6eeccbb",
+      "size": [
+        382,
+        73
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/402eaafee12e8089b35fdd29fe8b45dd/image-5.png": {
+      "sha256": "b62461985104f919aa5aa884b6e12f90462ac1644ea29aa2d236fe65e0c25862",
+      "size": [
+        478,
+        157
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/402eaafee12e8089b35fdd29fe8b45dd/image-6.png": {
+      "sha256": "ba511a37f28e30a3372d5eb3f080083251e993b0372027994dd939dd079fb93a",
+      "size": [
+        446,
+        98
+      ],
+      "rectangles": [
+        [
+          1,
+          25,
+          351,
+          55
+        ]
+      ],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/402eaafee12e8089b35fdd29fe8b45dd/image.png": {
+      "sha256": "90a53a8621161afcc77dffb53a8abbfa72b8dc93ac08955b7c663c54b48cea6a",
+      "size": [
+        807,
+        294
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/403eaafee12e801daa88c5acb8cfa44a/image-2.png": {
+      "sha256": "5b366a7616ad9c9507c78d7c27e093d2a53b3368cdcc2d7a4044461786cb083e",
+      "size": [
+        417,
+        181
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/403eaafee12e801daa88c5acb8cfa44a/image-3.png": {
+      "sha256": "f0dead5844cd899524be3e4f713b82b5702bd6fb645d8a600cff9c2fc675f3e3",
+      "size": [
+        966,
+        151
+      ],
+      "rectangles": [
+        [
+          0,
+          101,
+          939,
+          139
+        ]
+      ],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/403eaafee12e801daa88c5acb8cfa44a/image.png": {
+      "sha256": "009cb23e3e4ac904e93e4a166d322153d9ec17531ee62ad138a95e9855d3fd23",
+      "size": [
+        814,
+        191
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/403eaafee12e80c9879dfd13f8f0c1f9/image-2.png": {
+      "sha256": "599a0aa50d6194dcf526195e6c70f7785a6c3c3a97356b5727150ee33d725a2e",
+      "size": [
+        1899,
+        1253
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/403eaafee12e80c9879dfd13f8f0c1f9/image-3.png": {
+      "sha256": "09b0818cf11402ff6c1af53c4066fedea6e698be7498a434f23116bf91b75642",
+      "size": [
+        434,
+        161
+      ],
+      "rectangles": [
+        [
+          154,
+          125,
+          425,
+          154
+        ]
+      ],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/403eaafee12e80c9879dfd13f8f0c1f9/image.png": {
+      "sha256": "40180eb1766cf05a2dac2153b0fa6b29cc1f1da215411ad952b6246487ce2318",
+      "size": [
+        630,
+        95
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/403eaafee12e80ccbfc4cc29242f0675/image-2.png": {
+      "sha256": "8800821f41cca0ddc090841e2d4721201bb12e2dd597750a49b794ddcf54b300",
+      "size": [
+        805,
+        186
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/403eaafee12e80ccbfc4cc29242f0675/image-3.png": {
+      "sha256": "229e3a356360f21277fd6b6ed70cab4e9405d0eaa7c392b395e9916380be22dd",
+      "size": [
+        742,
+        110
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/403eaafee12e80ccbfc4cc29242f0675/image-4.png": {
+      "sha256": "0a77726000bb5ee20a92426522fbf6ac446c2eb831eba83f80b08106e2964adb",
+      "size": [
+        833,
+        438
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/403eaafee12e80ccbfc4cc29242f0675/image-5.png": {
+      "sha256": "a595474c8ae7dd2568a56ac649c2c6f487f33f3ce6e2ceeade531302211bcb6f",
+      "size": [
+        873,
+        204
+      ],
+      "rectangles": [
+        [
+          135,
+          137,
+          758,
+          174
+        ]
+      ],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/403eaafee12e80ccbfc4cc29242f0675/image.png": {
+      "sha256": "1d64d5ca67550df1568ca1be2b1125b89e693ab5b585fe019a14b94a80a03799",
+      "size": [
+        772,
+        187
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/404eaafee12e803986d8c3f8a9a72303/image-2.png": {
+      "sha256": "88ebe6f031cec040771c30926bff68818fa831557dcf71db9c8a8f74b907bf69",
+      "size": [
+        753,
+        73
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/404eaafee12e803986d8c3f8a9a72303/image-3.png": {
+      "sha256": "a6a2b5c007e94948d4db226bb2092204079435955d158b0993813980efe86da7",
+      "size": [
+        813,
+        85
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/404eaafee12e803986d8c3f8a9a72303/image-4.png": {
+      "sha256": "a2448e5b55112b2463ae0d430f38e64fbfe54a990f62245922b30a118fe22dfe",
+      "size": [
+        778,
+        75
+      ],
+      "rectangles": [
+        [
+          4,
+          45,
+          336,
+          74
+        ]
+      ],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/404eaafee12e803986d8c3f8a9a72303/image.png": {
+      "sha256": "0a57920719a5a8ee99a41958f0eab12ce38e09692f7de8176d5dc9cda4a8bf9b",
+      "size": [
+        469,
+        126
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/404eaafee12e803bbdd3defca223993e/image-2.png": {
+      "sha256": "af4b0de5689d41ef8aec6c2568abdb959e81fd9a5f12926de5d0d53560fc645f",
+      "size": [
+        719,
+        148
+      ],
+      "rectangles": [
+        [
+          30,
+          76,
+          667,
+          133
+        ]
+      ],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/404eaafee12e803bbdd3defca223993e/image.png": {
+      "sha256": "224088cd42fb191f8e2f1f7e58863a92a07e581c9d55231f65210222ca398bac",
+      "size": [
+        888,
+        193
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/40aeaafee12e80c59e13e04ba8279681/eed631aa-3f3b-45be-9e60-2829856619b2.png": {
+      "sha256": "2254b0b2c3814577ab14b2c288a133de97665a79595016ad74b922461f5e206c",
+      "size": [
+        766,
+        345
+      ],
+      "rectangles": [
+        [
+          305,
+          190,
+          638,
+          219
+        ]
+      ],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/40aeaafee12e80c59e13e04ba8279681/image-2.png": {
+      "sha256": "ec948a65fd1107b5929d839e279aa0667a3b0e535fb99ae3eff9749a21a79171",
+      "size": [
+        826,
+        185
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/40aeaafee12e80c59e13e04ba8279681/image-3.png": {
+      "sha256": "71702bd98583a90dc346ee3d3142110c472ed50fb3c9d654c6ed90574d434320",
+      "size": [
+        598,
+        235
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/40aeaafee12e80c59e13e04ba8279681/image-4.png": {
+      "sha256": "77672af936a9b771d93ae8f9ec183dd29b2c30f258500a074c1301e4ddaea564",
+      "size": [
+        360,
+        232
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/40aeaafee12e80c59e13e04ba8279681/image.png": {
+      "sha256": "ee5c8f94c8c94c0397eeca9bab235f7d7e2401df4cf291cf5bfa2f4913568493",
+      "size": [
+        498,
+        74
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/40beaafee12e80028157f16ae0b2f40b/image-2.png": {
+      "sha256": "df2b47317ba5787cfea7cb09b5a17aa1a2463b7f50b8143abfd8a67bbc159d10",
+      "size": [
+        396,
+        134
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/40beaafee12e80028157f16ae0b2f40b/image-3.png": {
+      "sha256": "07327ae9b5d79a4cbcd8d8a35248d046a71fab4448555d98a55ec6d31b88f99a",
+      "size": [
+        791,
+        181
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/40beaafee12e80028157f16ae0b2f40b/image-4.png": {
+      "sha256": "11bc93cad7a0d96c643be9503869d0390442dd70fcff35e6adc450335d8ee414",
+      "size": [
+        754,
+        91
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/40beaafee12e80028157f16ae0b2f40b/image-5.png": {
+      "sha256": "84a2cc560b095bb223e7c75f870f9fe3648eba7feed60904cec3422fb855f2a3",
+      "size": [
+        773,
+        146
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/40beaafee12e80028157f16ae0b2f40b/image-6.png": {
+      "sha256": "234cf86d89cfa6735a4278e6b9c1ae5a02ac15850f0ba89d535a2632034b825d",
+      "size": [
+        1409,
+        1049
+      ],
+      "rectangles": [
+        [
+          248,
+          233,
+          989,
+          275
+        ]
+      ],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/40beaafee12e80028157f16ae0b2f40b/image.png": {
+      "sha256": "7da0d9d23e8cea2a2ee7e6dbb9006400d5684a11eb7b3f78907d75c4eaab2da7",
+      "size": [
+        898,
+        449
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/40beaafee12e807b9abec64327a9d99f/image-2.png": {
+      "sha256": "aca123426a05422ba510ac6e282c869f3ce67040641dafb21e583ee45e9bb300",
+      "size": [
+        465,
+        134
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/40beaafee12e807b9abec64327a9d99f/image-3.png": {
+      "sha256": "861d9fe983dfe9ed76f143d70d11a7057ae579eac9e7f0f63a72e215c7ffca40",
+      "size": [
+        1221,
+        237
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/40beaafee12e807b9abec64327a9d99f/image-4.png": {
+      "sha256": "8638f0b4a85501e2c770975267b8582a77b491a6bb27f6c38a301a6d43dc23ff",
+      "size": [
+        812,
+        104
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/40beaafee12e807b9abec64327a9d99f/image-5.png": {
+      "sha256": "f0585bffe43160959c5aa895bf06f7f29fab3425ff252ca657777d774917dbc1",
+      "size": [
+        821,
+        297
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/40beaafee12e807b9abec64327a9d99f/image-6.png": {
+      "sha256": "b3f97d78aedad11e23162b8f80fb5ca6991c05eded50f21638da9e1556a74d75",
+      "size": [
+        963,
+        91
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/40beaafee12e807b9abec64327a9d99f/image-7.png": {
+      "sha256": "85becca6390757a15156745a2957b545303f1bf043a5da59780e3d63896fa3b4",
+      "size": [
+        633,
+        294
+      ],
+      "rectangles": [
+        [
+          0,
+          265,
+          330,
+          291
+        ]
+      ],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/40beaafee12e807b9abec64327a9d99f/image.png": {
+      "sha256": "9584a586ae94523a2f9d4242a5b39765e7bd2f77381aab845ab12e8f04f874e7",
+      "size": [
+        393,
+        120
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/414eaafee12e80bc8f98cff0155e918a/image-10.png": {
+      "sha256": "ac1b50fd48c89d732c6e390dff9cdea413be5b75fdc65b2f801a441a29931052",
+      "size": [
+        1298,
+        196
+      ],
+      "rectangles": [
+        [
+          1,
+          87,
+          525,
+          145
+        ]
+      ],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/414eaafee12e80bc8f98cff0155e918a/image-2.png": {
+      "sha256": "8c2666c409ac3744e0826ea75560f184fcf8ee5406ec5985f2beb5a09d48f29d",
+      "size": [
+        1642,
+        864
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/414eaafee12e80bc8f98cff0155e918a/image-3.png": {
+      "sha256": "b9a58e2585fea76a2cb5546e76f1bd1fccab7d9d27482152c9a220b302570d92",
+      "size": [
+        1198,
+        280
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/414eaafee12e80bc8f98cff0155e918a/image-4.png": {
+      "sha256": "4780e5eca5120987c1d993edefe1f720ffdc25d6b519270bbd43ae224cc60340",
+      "size": [
+        1280,
+        236
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/414eaafee12e80bc8f98cff0155e918a/image-5.png": {
+      "sha256": "c583293a40f6d7203739119d4127bfb8fc73157a1a905eeea7635a9d9ecd2b65",
+      "size": [
+        846,
+        254
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/414eaafee12e80bc8f98cff0155e918a/image-6.png": {
+      "sha256": "e980483c829fdc3d52c804e7c38f1cb2eeaefaec619137cf360fdc2847ce157b",
+      "size": [
+        1568,
+        298
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/414eaafee12e80bc8f98cff0155e918a/image-7.png": {
+      "sha256": "cc5d3de8d2d8ade92b02b43c6bfc2aa6d5cfa8dd7e3cee167734f475d6af157c",
+      "size": [
+        1580,
+        510
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/414eaafee12e80bc8f98cff0155e918a/image-8.png": {
+      "sha256": "f622c3b298646fb4212fee21086bbdc37b256fa9357b4f3a728f4b7cfa4b6ae7",
+      "size": [
+        732,
+        226
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/414eaafee12e80bc8f98cff0155e918a/image-9.png": {
+      "sha256": "66aebba1477ff415c454920b503473e82ec50d04e5dd1b0738eb0581e210671c",
+      "size": [
+        1142,
+        364
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/414eaafee12e80bc8f98cff0155e918a/image.png": {
+      "sha256": "dd09fe2a87a72eeb11716a555b07e0642052ca9bed796d2e1d8bf2fdb42a811f",
+      "size": [
+        1642,
+        232
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/415eaafee12e808db0e4f20de18ed882/Snapzy_2026-11-11_11-03-34_726.png": {
+      "sha256": "28e07637d349e4534a503f793fd4c3c13089214c1d870449ba0097f9ab8ac85d",
+      "size": [
+        1666,
+        796
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/415eaafee12e808db0e4f20de18ed882/Snapzy_2026-11-11_12-08-31_644.png": {
+      "sha256": "f52db6b3305db9dfc90670f206d0b4fb5729528b05daae29b1d813df00a3c285",
+      "size": [
+        2525,
+        513
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/415eaafee12e808db0e4f20de18ed882/Snapzy_2026-11-11_12-10-10_303.png": {
+      "sha256": "695aeac1c93d8bfdb66e203798d09005df11d128539d0d8fd6f4f8c0953c2cd0",
+      "size": [
+        1598,
+        681
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/415eaafee12e808db0e4f20de18ed882/Snapzy_2026-11-11_12-14-00_140.png": {
+      "sha256": "709a309d336dc4e5e11b72687a7fe9e2957ce6d123ad83db6c02dbd3aec0ce1e",
+      "size": [
+        922,
+        258
+      ],
+      "rectangles": [
+        [
+          13,
+          133,
+          710,
+          202
+        ]
+      ],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/415eaafee12e808db0e4f20de18ed882/image-2.png": {
+      "sha256": "4da35d0cc053b8991da77d433bbdd0bbdf419089bd5942a0889d9b57d4e0798f",
+      "size": [
+        1530,
+        786
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/415eaafee12e808db0e4f20de18ed882/image-3.png": {
+      "sha256": "31ee464e961e999ebda1fc8232ac3e334eada6c5af79003a10b5fbb459bdd96f",
+      "size": [
+        1588,
+        416
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/415eaafee12e808db0e4f20de18ed882/image-4.png": {
+      "sha256": "7adf4dca6e6fd655fc052f0c1f46008ce167eec582adff7c3ad91262fe0f611b",
+      "size": [
+        2536,
+        958
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/415eaafee12e808db0e4f20de18ed882/image-5.png": {
+      "sha256": "62c47111fd7ce8649d588f2bfff32f5d4942f0742a4de83f26e3ae320a7cdf85",
+      "size": [
+        1254,
+        530
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/415eaafee12e808db0e4f20de18ed882/image-6.png": {
+      "sha256": "4487bfe92b81a0300fdae7d6d7e85d258b4988314e42707609cfa22618f70b4d",
+      "size": [
+        1380,
+        396
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/415eaafee12e808db0e4f20de18ed882/image.png": {
+      "sha256": "0f43159c5eda8fdfde0dbcdb386c855ace31dc9d4e90d2d999b770bfe71465ff",
+      "size": [
+        1646,
+        212
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/415eaafee12e80948596e580d1bfe526/Snapzy_2026-11-13_15-15-05_104.png": {
+      "sha256": "05253c84e42bbbe8d564b0d35feff4edbac2577aeeab5644710e9a5f06757a11",
+      "size": [
+        828,
+        97
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/415eaafee12e80948596e580d1bfe526/Snapzy_2026-11-13_15-24-04_888.png": {
+      "sha256": "9fd4b9facc558c6227ab1b422a66aaad5526206139aa9e01df483542c7cf69e8",
+      "size": [
+        503,
+        515
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/415eaafee12e80948596e580d1bfe526/Snapzy_2026-11-13_15-43-12_611.png": {
+      "sha256": "ce21a3400b6cbea52fe19899ac9558820f0faeb5d6f50f50c0e98c641d763c43",
+      "size": [
+        1281,
+        239
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/415eaafee12e80948596e580d1bfe526/Snapzy_2026-11-13_15-56-44_376.png": {
+      "sha256": "7a2a08657bc9b9ca4f6fb027dbe35ea75dbbc2240c1f905048ce93c99906590c",
+      "size": [
+        941,
+        654
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/415eaafee12e80948596e580d1bfe526/Snapzy_2026-11-13_15-58-05_804.png": {
+      "sha256": "eff47563d743b743e2288d45ae72179caa32b609efc11e8e19cc5ff6e831b206",
+      "size": [
+        646,
+        258
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/415eaafee12e80948596e580d1bfe526/Snapzy_2026-11-13_16-41-54_220.png": {
+      "sha256": "6b42bad4bd33b46768820b30648584ceb5234755bcf77dc97685e1d28bc9c7a7",
+      "size": [
+        601,
+        397
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/415eaafee12e80948596e580d1bfe526/Snapzy_2026-11-23_00-37-37_110.png": {
+      "sha256": "f49737766650f80719112164686a8b54800cb9207bc0494d56c4d8f12dca389a",
+      "size": [
+        1116,
+        742
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/415eaafee12e80948596e580d1bfe526/Snapzy_2026-11-23_00-38-48_844.png": {
+      "sha256": "279c06463288aba6d9957758510a71cc516acd656d4dcdc6b41710cc17463bde",
+      "size": [
+        425,
+        160
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/415eaafee12e80948596e580d1bfe526/Snapzy_2026-11-23_01-02-24_200.png": {
+      "sha256": "53d9d22db11c54718f4eb864e834ae9f0785da138862fb392f322577876184d0",
+      "size": [
+        634,
+        180
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/415eaafee12e80948596e580d1bfe526/Snapzy_2026-11-23_01-04-03_631.png": {
+      "sha256": "0466948e195cf4994264e6736042e5f7e9bb8274fce79f7a687f2f95051e778e",
+      "size": [
+        612,
+        112
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/415eaafee12e80948596e580d1bfe526/Snapzy_2026-11-23_01-04-38_274.png": {
+      "sha256": "04f304f195b9766dccfe48b3673e9df00da2768a452849fae4747085417729a1",
+      "size": [
+        465,
+        96
+      ],
+      "rectangles": [
+        [
+          49,
+          39,
+          317,
+          66
+        ]
+      ],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/420eaafee12e8058801ae8eb11fce4e7/Snapzy_2026-11-23_01-27-57_559.png": {
+      "sha256": "33be26985f14ca458c0345aae89909c0352081302920115afad1885d55cc73ce",
+      "size": [
+        355,
+        59
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/420eaafee12e8058801ae8eb11fce4e7/Snapzy_2026-11-23_01-30-15_014.png": {
+      "sha256": "30ff173986c2aebb70740abee36f49d88dcb2d115126b5944d3ed223051c0712",
+      "size": [
+        365,
+        85
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/420eaafee12e8058801ae8eb11fce4e7/Snapzy_2026-11-23_01-31-06_902.png": {
+      "sha256": "4bb89bdf39420be00109326546c8f63592e5caa379aba7db17a98ae694d0c731",
+      "size": [
+        456,
+        302
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/420eaafee12e8058801ae8eb11fce4e7/Snapzy_2026-11-23_01-34-02_580.png": {
+      "sha256": "79364be28d984e88fd801cf3ad243c330cbcfa7e647290868a9bc951763d05bc",
+      "size": [
+        684,
+        304
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/420eaafee12e8058801ae8eb11fce4e7/Snapzy_2026-11-23_01-43-06_087.png": {
+      "sha256": "f1a92521f39a9cbf73530c385ed9a005fbe8a17b4bfebd2547dd9c4730c9f583",
+      "size": [
+        895,
+        345
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/420eaafee12e8058801ae8eb11fce4e7/Snapzy_2026-11-23_01-43-42_248.png": {
+      "sha256": "5f2a3fa2ee18cc87f7f9cc93fcccf2fa80c94fdbdcc42f1cd0c325084215dc6c",
+      "size": [
+        568,
+        641
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/420eaafee12e8058801ae8eb11fce4e7/Snapzy_2026-11-23_01-52-38_749.png": {
+      "sha256": "8faf2e9f3c6db258fa19d95f5f77b11341ac6b00bd721a3ede5b167768ad3de3",
+      "size": [
+        1366,
+        385
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/420eaafee12e8058801ae8eb11fce4e7/Snapzy_2026-11-23_01-52-51_513.png": {
+      "sha256": "1c44dd4e83ac34ceba16613ff14d85e4f206cb4a696f78ab990f96b09fe9e91e",
+      "size": [
+        1258,
+        675
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/420eaafee12e8058801ae8eb11fce4e7/Snapzy_2026-11-23_01-55-34_702.png": {
+      "sha256": "512164498a02a26816584ea676d21a7179e5bf8df5253da406dd97580a4b0096",
+      "size": [
+        1257,
+        1009
+      ],
+      "rectangles": [
+        [
+          100,
+          352,
+          563,
+          379
+        ]
+      ],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/420eaafee12e8093bb40f425f7e92517/Snapzy_2026-11-25_00-53-06_430.png": {
+      "sha256": "bc6a64be6a8f687fecf1cfe6498418fb9f898850b28690ec9c7a39a785f74d0a",
+      "size": [
+        1006,
+        130
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/420eaafee12e8093bb40f425f7e92517/Snapzy_2026-11-25_00-58-59_932.png": {
+      "sha256": "eacfdda31f4b412120c98e3640bf1d9bb03c27b53f517ba85e6b551e46b69e62",
+      "size": [
+        953,
+        293
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/420eaafee12e8093bb40f425f7e92517/Snapzy_2026-11-25_01-49-14_977.png": {
+      "sha256": "6584b496827108bbfce9df1787d10c01645fc085074202454c1ea7a05a85e1b9",
+      "size": [
+        2609,
+        1241
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/420eaafee12e8093bb40f425f7e92517/Snapzy_2026-11-25_01-51-30_729.png": {
+      "sha256": "7c0f4b295ed376f033eb112b87bd80e47061deaff1c22578d57123fbfbd17f14",
+      "size": [
+        2516,
+        429
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/420eaafee12e8093bb40f425f7e92517/Snapzy_2026-11-25_01-52-25_113.png": {
+      "sha256": "f6f7372d229cd5a5bc2bd9707a7a6ffe825701e29ae060d235bef8f1e1c8cf9b",
+      "size": [
+        2657,
+        1477
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/420eaafee12e8093bb40f425f7e92517/Snapzy_2026-11-25_01-53-22_899.png": {
+      "sha256": "f52910b02066eff36c5f9815137a7e194b3439f84efb8d98265f0f4524a0b535",
+      "size": [
+        1601,
+        262
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/420eaafee12e8093bb40f425f7e92517/Snapzy_2026-11-25_01-57-37_528.png": {
+      "sha256": "1ed798df024a6f766cd43103a7d153328595dadad9d5f3a2fd14c5dd2a4b3835",
+      "size": [
+        1634,
+        894
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/420eaafee12e8093bb40f425f7e92517/Snapzy_2026-11-25_01-58-09_968.png": {
+      "sha256": "7f7bd0af5983472e066b68879a8ec1917fbdfe6315313e915542efe152ca0926",
+      "size": [
+        732,
+        279
+      ],
+      "rectangles": [
+        [
+          0,
+          173,
+          654,
+          229
+        ]
+      ],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/420eaafee12e8093bb40f425f7e92517/fluidicon.png": {
+      "sha256": "2a899a9f5165ea57059efa5f45110110b6a0729b19ced2964adcd50cfe73a671",
+      "size": [
+        512,
+        512
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/420eaafee12e8093bb40f425f7e92517/reverse-shell-via-Jenkins.png": {
+      "sha256": "ae246aa412fcd14caeb73249c19747416de9f79c1ae43039b860a8e1640b0398",
+      "size": [
+        1200,
+        600
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/423eaafee12e803687cfef6a016c0ba9/Snapzy_2026-12-31_00-03-36_113.png": {
+      "sha256": "4551aa5fe5bee54a584093f0ad6a0171bb0d85eb52f035349eea5c0d91ff98c3",
+      "size": [
+        1692,
+        1203
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/423eaafee12e803687cfef6a016c0ba9/Snapzy_2026-12-31_00-05-34_423.png": {
+      "sha256": "cc595d36b5031b5039fd0fa68d19836cbd530bcb1f2f28ce4a87145a4cfd3c90",
+      "size": [
+        1046,
+        428
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/423eaafee12e803687cfef6a016c0ba9/Snapzy_2026-12-31_00-08-13_801.png": {
+      "sha256": "1e8b57a7e4eec480e64497bd693bfb9bf6218be36709f87f8ac1eea836e4a3b5",
+      "size": [
+        1661,
+        355
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/423eaafee12e803687cfef6a016c0ba9/Snapzy_2026-12-31_00-08-41_662.png": {
+      "sha256": "7640aaf96bc40d9e8bca3cfb2b9b8ac7074a4362074209ae1a6f06e8ed4fa785",
+      "size": [
+        1691,
+        752
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/423eaafee12e803687cfef6a016c0ba9/Snapzy_2026-12-31_00-56-56_831.png": {
+      "sha256": "bcb764a30909fb93d018ca8a1171f4d12205a12c56949446668db62c475951c6",
+      "size": [
+        1519,
+        396
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/423eaafee12e803687cfef6a016c0ba9/Snapzy_2026-12-31_00-58-13_267.png": {
+      "sha256": "cb73eb57dad5fa8002d74ef13577cd591556b963cd686235a4758158ac6a3d86",
+      "size": [
+        1247,
+        232
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/423eaafee12e803687cfef6a016c0ba9/Snapzy_2026-12-31_01-16-19_863.png": {
+      "sha256": "cfe4a22f33f4ef30b2415620c8b6abe572f2581faa41b72b966fd444b7caf110",
+      "size": [
+        1396,
+        402
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/423eaafee12e803687cfef6a016c0ba9/Snapzy_2026-12-31_01-19-52_043.png": {
+      "sha256": "30469ab6a6f7d9ea987db79c90e4ea814b85f1c4ca75d4ced064994280a14284",
+      "size": [
+        1657,
+        603
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/423eaafee12e803687cfef6a016c0ba9/Snapzy_2026-12-31_01-28-44_061.png": {
+      "sha256": "459fda3368dfaf614f958f0cc6e8bba4029ce29b9e1df4aadb85d6f81e3c8f72",
+      "size": [
+        1742,
+        492
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/423eaafee12e803687cfef6a016c0ba9/Snapzy_2026-12-31_01-32-00_613.png": {
+      "sha256": "d28ef783d1587487011c369fae6517ff01be21912137269468f52e933049237d",
+      "size": [
+        853,
+        211
+      ],
+      "rectangles": [
+        [
+          0,
+          93,
+          713,
+          162
+        ]
+      ],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/423eaafee12e803687cfef6a016c0ba9/Snapzy_2026-12-31_01-32-52_519.png": {
+      "sha256": "09dadfee368191c09db61383cc6909914ea1c48b339a12ee67301754c463b74a",
+      "size": [
+        1698,
+        321
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/423eaafee12e803687cfef6a016c0ba9/Snapzy_2026-12-31_01-34-57_539.png": {
+      "sha256": "e9ed35386c3a8ddb5b6ae28b8650b21a94b2d92a24652be980890b368be99e2e",
+      "size": [
+        1677,
+        520
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/423eaafee12e8064bfa9f22284752f53/Snapzy_2026-11-26_01-50-45_461.png": {
+      "sha256": "9fe3d6e34207fa08e4e35b353db1af179adb5e05a17f4aad8092f36ebe5f82d9",
+      "size": [
+        375,
+        77
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/423eaafee12e8064bfa9f22284752f53/Snapzy_2026-11-26_01-55-39_364.png": {
+      "sha256": "f5fc08a8c1fd1d3370f58b74b75d68d650b4e46300c0aad72116b2f333f5a7ee",
+      "size": [
+        514,
+        129
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/423eaafee12e8064bfa9f22284752f53/Snapzy_2026-11-26_02-01-34_243.png": {
+      "sha256": "a976e84756dbc058b991c43bc6866d1a4bce58f272740132b961fde92bc9657c",
+      "size": [
+        546,
+        221
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/423eaafee12e8064bfa9f22284752f53/Snapzy_2026-11-26_02-13-27_429.png": {
+      "sha256": "3c3ef415a5b221e058cd8e19ed97b6e49cad11af284615a732d72b488a4f5057",
+      "size": [
+        753,
+        171
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/446eaafee12e804e9debe716a2d76675/Snapzy_2027-01-01_01-47-40_035.png": {
+      "sha256": "6a3455f52253e0a75adfd251e41f641958a60ae1e27744b261a5fa4710b42c9a",
+      "size": [
+        1724,
+        1070
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/446eaafee12e804e9debe716a2d76675/Snapzy_2027-01-01_01-55-45_279.png": {
+      "sha256": "81db9304970832fe98d49cee3d3818172f2e925cf10748e5e2571ca18cdb1383",
+      "size": [
+        826,
+        796
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/446eaafee12e804e9debe716a2d76675/Snapzy_2027-01-01_01-57-40_909.png": {
+      "sha256": "6313d5e36672638656308e82be712508988aff7df18dbde17862b1d5eb583eae",
+      "size": [
+        1576,
+        429
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/446eaafee12e804e9debe716a2d76675/Snapzy_2027-01-01_02-05-36_818.png": {
+      "sha256": "21cffb2300ff4d2d9091f7d9cff0a0b68efe8a5099a5ffca40d1350fa1c560e6",
+      "size": [
+        2903,
+        1568
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/446eaafee12e804e9debe716a2d76675/Snapzy_2027-01-01_02-15-01_681.png": {
+      "sha256": "4652b2ff30d2da9a2ad744a5c6cbb540a44375ec317fb0f36df3d528fb96ac6e",
+      "size": [
+        1679,
+        359
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/446eaafee12e804e9debe716a2d76675/Snapzy_2027-01-01_02-22-54_935.png": {
+      "sha256": "95178df6bd7f83a268bb0fdb3546488ce394fc9eef775f667669add20f16df2b",
+      "size": [
+        1087,
+        204
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/446eaafee12e804e9debe716a2d76675/Snapzy_2027-01-01_02-27-49_995.png": {
+      "sha256": "ff2215aae09178ef4363ebda6ce4cb6f9716e8397c014fa2927bb596884a41a7",
+      "size": [
+        1693,
+        580
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/446eaafee12e804e9debe716a2d76675/Snapzy_2027-01-01_02-30-49_794.png": {
+      "sha256": "1ec89bbe718b7db08795e3d964fea5ec9d3fe162402cce4f9d3b3e138bf6c5bb",
+      "size": [
+        1682,
+        309
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/446eaafee12e804e9debe716a2d76675/Snapzy_2027-01-01_02-33-47_692.png": {
+      "sha256": "ce17db2c7b22abce754f074ca02477703e49e5c3df2677985433fa2764435084",
+      "size": [
+        1690,
+        629
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/446eaafee12e804e9debe716a2d76675/Snapzy_2027-01-01_02-36-47_188.png": {
+      "sha256": "b85697f8cc1b0789159d16db00db4119693e39572126504ae75a5594ad633ed1",
+      "size": [
+        1687,
+        261
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/446eaafee12e804e9debe716a2d76675/Snapzy_2027-01-01_02-37-27_490.png": {
+      "sha256": "2004c4cbc288da1e8b193953c752d382d0e644ce7a5ba89112484b4849a9612b",
+      "size": [
+        1628,
+        107
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/446eaafee12e804e9debe716a2d76675/Snapzy_2027-01-01_23-44-46_198.png": {
+      "sha256": "91e93a58b0c99937606f5455a8c618885750785e21777cc20bc23bb11759305f",
+      "size": [
+        1573,
+        313
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/446eaafee12e804e9debe716a2d76675/Snapzy_2027-01-01_23-46-14_190.png": {
+      "sha256": "401558c4d6de6a95cb18359e05d9f1d2d0bc0e69b045708fb805b5fbc95f30c5",
+      "size": [
+        1641,
+        528
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/446eaafee12e804e9debe716a2d76675/Snapzy_2027-01-01_23-46-50_851.png": {
+      "sha256": "f14797d2019b49db26470eb150defe72827afcc65dfb01a846eb4bbe198fe2c1",
+      "size": [
+        1636,
+        686
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/446eaafee12e804e9debe716a2d76675/Snapzy_2027-01-01_23-52-04_214.png": {
+      "sha256": "de8ef5516beeb3bbad648a992b74e158e0eabc164a666cd37b294b431c4412d3",
+      "size": [
+        809,
+        171
+      ],
+      "rectangles": [
+        [
+          7,
+          97,
+          808,
+          170
+        ]
+      ],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/446eaafee12e804e9debe716a2d76675/Snapzy_2027-01-01_23-52-47_813.png": {
+      "sha256": "ca152a2d3bae9b5a336e2ebaa985b65fd33d3951fdf09271813d38a16bd44b37",
+      "size": [
+        818,
+        164
+      ],
+      "rectangles": [
+        [
+          6,
+          94,
+          809,
+          163
+        ]
+      ],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": true
+    },
+    "assets/img/notion/447eaafee12e80868194f9d066f1880a/Snapzy_2027-01-01_21-23-04_458.png": {
+      "sha256": "476e3fd11bfaacb6b8e191be8e849502e54b925e6c3c638b0f2493d8344bb402",
+      "size": [
+        740,
+        109
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/447eaafee12e80868194f9d066f1880a/Snapzy_2027-01-01_21-24-19_554.png": {
+      "sha256": "3ccfa38714c1bf550359f903ab136437559dbf4b3d36b89fb363e49b6aa64412",
+      "size": [
+        732,
+        290
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/447eaafee12e80868194f9d066f1880a/Snapzy_2027-01-01_21-34-29_803.png": {
+      "sha256": "afc3302682bea9a110b175e106dad13a2543cf698e423cdb58a67de5ee2937b4",
+      "size": [
+        1260,
+        893
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/447eaafee12e80868194f9d066f1880a/Snapzy_2027-01-01_21-34-40_478.png": {
+      "sha256": "8f1105f6393ad11253211166cdc542f0fbc2132ba42a78257573e6c9820d435e",
+      "size": [
+        1610,
+        292
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/447eaafee12e80a59379c5775e0a57c8/Snapzy_2027-01-01_00-25-59_488.png": {
+      "sha256": "6e2cb1ee651bd6a1ddca6c9115155b1d0980654c32f24eba8897139e55403764",
+      "size": [
+        721,
+        171
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/447eaafee12e80a59379c5775e0a57c8/Snapzy_2027-01-01_00-29-02_409.png": {
+      "sha256": "633496413990bf259e5d2c1f29d855b1a28b551bc55580e408273bd509552044",
+      "size": [
+        297,
+        93
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/447eaafee12e80a59379c5775e0a57c8/Snapzy_2027-01-01_00-30-01_586.png": {
+      "sha256": "20b85daf374277d519b3312c415a11b8284029755104922ed77109701c94ab22",
+      "size": [
+        544,
+        220
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    },
+    "assets/img/notion/447eaafee12e80a59379c5775e0a57c8/Snapzy_2027-01-01_00-30-34_391.png": {
+      "sha256": "fcf259cfd2d4b11ad9775ab82af5a0143eefaa8888f3a9b910910b95a82ef034",
+      "size": [
+        1233,
+        259
+      ],
+      "rectangles": [],
+      "detector": "3:rapidocr-3.10.1",
+      "ctf": false
+    }
+  }
+}

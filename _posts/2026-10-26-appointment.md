@@ -159,7 +159,7 @@ SELECT * FROM users WHERE username = 'admin' # AND password = '1234';
 
 > Submit the flag located in the webpage after bypassing the login.
 
-<code>e3d0796d002a446c0e622226f42e9672</code>
+<code>[FLAG REDACTED]</code>
 
 <div class="notion-blank"></div>
 

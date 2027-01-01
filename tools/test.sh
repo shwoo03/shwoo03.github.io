@@ -49,6 +49,7 @@ read_baseurl() {
 }
 
 main() {
+  python3 tools/flag_redaction.py --check
   # clean up
   if [[ -d $SITE_DIR ]]; then
     rm -rf "$SITE_DIR"
@@ -61,6 +62,7 @@ main() {
     -d "$SITE_DIR$_baseurl" -c "$_config"
 
   # test
+  python3 tools/flag_redaction.py --check --site "$SITE_DIR"
   bundle exec htmlproofer "$SITE_DIR" \
     --disable-external \
     --ignore-urls "/^http:\/\/127.0.0.1/,/^http:\/\/0.0.0.0/,/^http:\/\/localhost/"

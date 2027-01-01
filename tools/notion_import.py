@@ -9,7 +9,8 @@ By default the post is written to _posts/ and every image/file is downloaded
 updates the existing post in place. See --help for options.
 
 Styles for the generated markup live in _sass/notion.scss.
-Only the Python standard library is used.
+Publishing also requires the project-local OCR dependencies listed in
+tools/flag-redaction-requirements.txt; imports fail closed without them.
 """
 
 import argparse
@@ -28,6 +29,8 @@ import urllib.parse
 import urllib.request
 from html.parser import HTMLParser
 from pathlib import Path
+
+from flag_redaction import prepare_import, project_path, register_import
 
 NOTION_API = "https://api.notion.com/v1"
 NOTION_VERSION = "2025-09-03"
@@ -1147,6 +1150,12 @@ def main():
         url_prefix = f"/assets/img/notion/{page_id.replace('-', '')}/"
 
     stage = asset_dir.parent / f".{asset_dir.name}.tmp"
+    for destination in (post_path, asset_dir, stage):
+        project_path(destination)
+    if args.record:
+        record_path = project_path(args.record)
+        if not record_path.is_relative_to(ROOT / ".cache"):
+            raise SystemExit("API recordings must stay in the ignored project-local .cache/ directory")
     shutil.rmtree(stage, ignore_errors=True)
     assets = Assets(stage, url_prefix)
     conv = Converter(client, assets, web=not args.no_web)
@@ -1184,6 +1193,18 @@ def main():
 
     content = build_front_matter(existing_fm, values) + "\n" + md_div("notion-page", body) + "\n"
 
+    # Fail closed before visible files are replaced; never publish original flags.
+    try:
+        if assets.warnings:
+            raise RuntimeError("Attachment download failed; cannot verify flag redaction")
+        content, redacted_images = prepare_import(content, stage, asset_dir)
+        # Notion prose often ends with one stray space; preserve Markdown's
+        # intentional two-space hard breaks while keeping the export diff clean.
+        content = re.sub(r"(?m)(?<! ) (?=\n)", "", content)
+    except Exception:
+        shutil.rmtree(stage, ignore_errors=True)
+        raise
+
     post_path.parent.mkdir(parents=True, exist_ok=True)
     post_path.write_text(content, encoding="utf-8")
     if existing and existing != post_path:
@@ -1191,6 +1212,7 @@ def main():
     shutil.rmtree(asset_dir, ignore_errors=True)
     if stage.exists():
         stage.rename(asset_dir)
+    register_import(redacted_images)
 
     if args.record:
         Path(args.record).write_text(json.dumps(record, ensure_ascii=False, indent=1), encoding="utf-8")

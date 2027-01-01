@@ -4,6 +4,33 @@ Personal Korean blog built with Jekyll + Chirpy 7.6, deployed to GitHub Pages
 (`https://스우스우.site`) by `.github/workflows/pages-deploy.yml` on every push to `main`.
 The repository is public: anything committed, including `_drafts/`, is visible.
 
+## Mandatory CTF flag redaction
+
+- Never commit or publish a CTF flag value, including answers, code blocks,
+  captions, alt text, screenshots, downloadable attachments or image metadata.
+  Preserve the Notion source; redact the blog export and its actual image bytes.
+- Run `tools/notion-post-python tools/flag_redaction.py --apply` using the project-local OCR environment
+  before publication. The Notion importer applies the same sanitizer to hidden
+  staging files before replacing any visible post. Do not bypass it.
+- Inspect every flag-result screenshot visually after OCR. Use opaque permanent
+  pixel masks, never blur, CSS overlays or unredacted linked originals. OCR alone
+  is not a guarantee; handle nonstandard flags explicitly.
+- `python3 tools/flag_redaction.py --check` and, after building,
+  `python3 tools/flag_redaction.py --check --site _site` MUST both pass before
+  committing or pushing. CI enforces both before artifact upload. Missing image
+  approvals, changed image bytes, unsupported media or a remaining value block
+  publication. Never weaken the gate or approve an image without review.
+- Commit sanitized assets and `tools/flag-redaction-manifest.json` together.
+  Keep originals, OCR transcripts, caches and temporary files in ignored
+  project-local `.cache/`, never in a public directory or commit.
+- The repository must use `git config core.hooksPath .githooks`. The pre-commit
+  hook checks an isolated copy of the staged tree, including partial staging.
+  Do not use `--no-verify`, unset the hook, or substitute working-tree approval
+  for staged-file checks. On another checkout, preserve any existing custom hook
+  and integrate this check before publishing rather than silently replacing it.
+- Setup, scope and limitations: `docs/flag-redaction.md`. Authorization to
+  publish does not authorize rewriting Git history or changing the Notion page.
+
 ## Local environment
 
 - The system Ruby is 4.0, which Chirpy does not support. Always use the keg-only Ruby 3.4:
@@ -30,7 +57,8 @@ The user does not run commands. They hand over a Notion link and talk to the age
 **Never commit or push before the user says "push 해줘" (or an equivalent explicit request).**
 The detailed procedure is in the `notion-post` skill: `.claude/skills/notion-post/SKILL.md`.
 
-- Importer: `tools/notion_import.py` (stdlib-only Python, run with `--help` for options).
+- Importer: `tools/notion_import.py` (run via `tools/notion-post-python`;
+  see `tools/flag-redaction-requirements.txt` and `--help` for options).
   Posts go to `_posts/`, original images and files to `assets/img/notion/<page-id>/`.
 - Styles for imported markup: `_sass/notion.scss`, loaded from `assets/css/jekyll-theme-chirpy.scss`.
   Everything is scoped to `.notion-page`, so hand-written posts are unaffected.
